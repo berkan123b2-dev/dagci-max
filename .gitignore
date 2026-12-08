@@ -1,0 +1,16 @@
+# İmza anahtarı ASLA depoya girmez
+*.jks
+*.keystore
+*.p12
+key.properties
+local.properties
+
+# derleme çıktıları
+*.apk
+*.aab
+*.ap_
+*.dex
+build/
+gen/
+classes/
+node_modules/
